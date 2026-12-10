@@ -1,0 +1,1 @@
+RCTF PROMPTING afin d avoir une gen d image sur une celebrite (ou perso de jeu/manga) decide dans un pack d images disponibles au debut de la periode et on va venir en tant qu enseignant generer une fois chaque prompt devant la classe de chaque groupe et on va critiquer avec toute la classe en quoi la prompt est bien ou non afin de regenerer l'image de cette personne   
