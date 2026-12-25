@@ -67,4 +67,5 @@
 
 ##  8. Attendus du Tronc Commun
 Cette activité répond directement aux objectifs de l'élève de :
-*   
+* Exemplifier des usages de l’intelligence artificielle (IA).
+* Intelligence artificielle [IA] : ensemble des théories et des techniques développant des programmes informatiques complexes capables de simuler certains traits de l’intelligence humaine.
